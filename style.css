@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+body {
+  background-color: rgb(10, 69, 77);
+  margin: 50px;
+  padding: 60px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+}
+ 
+nav {
+  background-color: rgb(23, 97, 72);
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+ 
+nav ul {
+  width: 100%;
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+ 
+nav li {
+  height: 50px;
+}
+ 
+nav a {
+  height: 100%;
+  padding: 0 30px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+}
+ 
+nav a:hover {
+  background-color: gray;
+}
+ 
+
+.Gallery {
+  border: 8px solid white;
+  margin: 20px auto;
+  padding: 20px;
+  font-size: 2em;
+  width: auto;
+  height: auto;
+  color: white;
+  text-align: center;
+}
+ 
+
+.video {
+  border: 8px solid white;
+  margin: 20px auto;
+  padding: 20px;
+  font-size: 2em;
+  width: auto;
+  height: auto;
+  color: white;
+  text-align: center;
+} 
+.Gallery:hover{
+transform: rotate(360deg);
+transition: 2s;
+}
+
+.Video:hover{
+  transform: scale(1.1) rotateX(150deg);
+}
+#output {
+      padding: 15px;
+      margin: 20px;
+      font-family: 'Times New Roman', Times, serif, sans-serif;
+      font-size: 16px;
+      border-radius: 6px;
+    }
+    #output h2 {
+      margin-top: 0;
+    }
+    .line {
+      margin-bottom: 5px;
+    }

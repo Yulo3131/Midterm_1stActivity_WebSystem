@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section>
+      <div id="output">
+        <h2>JavaScript Assignment Output</h2>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; Yulo & Friends</p>
+  </footer>
+
+ 
+  <script>
+  
+    const outputDiv = document.getElementById('output');
+
+    function show(text) {
+     
+      const p = document.createElement('p');
+      p.classList.add('line');
+      p.textContent = text;
+      outputDiv.appendChild(p);
+    }
+
+   
+    let firstName = "jhay";
+    let age = 16;
+    let isStudent = true;
+    show("1. VARIABLES:");
+    show("Name: " + firstName);
+    show("Age: " + age);
+    show("Is Student: " + isStudent);
+
+   
+    let a = 15;
+    let b = 5;
+    show(" ");
+    show("2. OPERATORS:");
+    show("a = 15, b = 5");
+    show("Addition: " + (a + b));
+    show("Subtraction: " + (a - b));
+    show("Multiplication: " + (a * b));
+    show("Division: " + (a / b));
+
+   
+    show(" ");
+    show("3. CONDITIONAL STATEMENTS:");
+    if (age >= 18) {
+      show(firstName + " is an adult.");
+    } else {
+      show(firstName + " is a minor.");
+    }
+
+    
+    show(" ");
+    show("4. LOOPS (Counting 1 to 20):");
+    for (let i = 1; i <= 21; i++) {
+      show(i);
+    }
+
+   
+    let greeting = "Can i have that " + firstName + "?";
+    show(" ");
+    show("5. STRINGS:");
+    show("Hello, " + greeting);
+    show("Uppercase: " + greeting.toUpperCase());
+    show("Length of greeting: " + greeting.length);
+
+   
+    function multiply(x, y) {
+      return x * y;
+    }
+    show(" ");
+    show("6. FUNCTIONS:");
+    show("5 x 6 = " + multiply(5, 6));
+
+   
+    let friend = {
+      name: "James",
+      age: 19,
+      hobby: "Gaming"
+    };
+    show(" ");
+    show("7. OBJECTS:");
+    show("Friend's Name: " + friend.name);
+    show("Friend's Age: " + friend.age);
+    show(friend.name + " loves " + friend.hobby + ".");
+    
+  </script>
+</body>
+</html>
